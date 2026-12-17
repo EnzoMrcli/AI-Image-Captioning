@@ -1,18 +1,18 @@
-# 📸 Du tri d’images à la génération de légendes
+# 📸 From Image Classification to Caption Generation
 
-**Projet collectif · Vision par ordinateur · Deep learning**
+**Team Project · Computer Vision · Deep Learning**
 
-Classer une image et la décrire sont deux problèmes différents. Le premier demande de choisir une catégorie. Le second demande de produire une phrase fidèle à la scène.
+Classifying an image and describing it are different tasks. One assigns a category; the other generates a sentence that accurately describes the scene.
 
-## Ma contribution
+## My Contribution
 
-J’ai ajouté le tri automatique des images de test au notebook de classification binaire et le notebook consacré à la génération de légendes.
+I added automatic sorting for test images to the binary classification notebook and added the image captioning notebook.
 
-## Mes contributions sur GitHub
+## My Contributions on GitHub
 
-- [Tri automatique des images de test](https://github.com/AirG213/deep-learning-image-caption-system/commit/1333f0f176f9ddd330bafde3bafaf50231f10654)
-- [Notebook de légendage](https://github.com/AirG213/deep-learning-image-caption-system/commit/984c9a4da3f7616a3c23d63db4ed4c459bd0d96b)
+- [Automatic sorting of test images](https://github.com/AirG213/deep-learning-image-caption-system/commit/1333f0f176f9ddd330bafde3bafaf50231f10654)
+- [Image captioning notebook](https://github.com/AirG213/deep-learning-image-caption-system/commit/984c9a4da3f7616a3c23d63db4ed4c459bd0d96b)
 
 ---
 
-[Enzo Marcelli](https://github.com/EnzoMrcli) · Présentation sans code source ni données internes.
+[Enzo Marcelli](https://github.com/EnzoMrcli) · Project overview with no source code or internal data.
